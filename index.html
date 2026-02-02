@@ -1,52 +1,147 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Study Tips: Learn Faster and Remember More (2026)</title>
-<meta name="description" content="Science-backed study techniques. Ace your exams with these proven methods.">
-<style>*{margin:0;padding:0;box-sizing:border-box}body{font-family:-apple-system,sans-serif;line-height:1.7;max-width:800px;margin:0 auto;padding:20px;background:#e8f5e9}h1{color:#2e7d32;margin-bottom:15px}h2{color:#388e3c;margin:25px 0 12px}.tip{background:#fff;padding:18px;border-radius:10px;margin:10px 0;box-shadow:0 2px 5px rgba(0,0,0,0.05)}.cta{background:#43a047;color:#fff;padding:20px;border-radius:10px;text-align:center;margin:25px 0}.cta a{color:#fff}.highlight{background:#c8e6c9;padding:12px;border-radius:6px;margin:10px 0}</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Smarter - Learn Anything Faster</title>
+    <meta name="description" content="Science-backed study techniques. Retain more, study less. Used by top students at elite universities.">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box}
+        :root{--primary:#14b8a6;--primary-dark:#0d9488;--bg:#080f0e;--card:#101918;--text:#ffffff;--text-muted:#94a3b8;--accent:#2dd4bf;--gradient:linear-gradient(135deg,#14b8a6 0%,#2dd4bf 50%,#5eead4 100%)}
+        body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);line-height:1.6;overflow-x:hidden}
+        .container{max-width:1200px;margin:0 auto;padding:0 24px}
+        .hero{min-height:100vh;display:flex;align-items:center;position:relative;overflow:hidden}
+        .hero::before{content:'';position:absolute;width:600px;height:600px;background:var(--gradient);filter:blur(120px);opacity:0.2;top:-200px;right:-200px;border-radius:50%;animation:float 8s ease-in-out infinite}
+        .hero::after{content:'';position:absolute;width:400px;height:400px;background:linear-gradient(135deg,#2dd4bf,#14b8a6);filter:blur(100px);opacity:0.15;bottom:-100px;left:-100px;border-radius:50%;animation:float 6s ease-in-out infinite reverse}
+        @keyframes float{0%,100%{transform:translate(0,0)}50%{transform:translate(30px,30px)}}
+        .hero-content{position:relative;z-index:1;text-align:center;padding:80px 0}
+        .badge{display:inline-flex;align-items:center;gap:8px;background:rgba(20,184,166,0.2);border:1px solid rgba(20,184,166,0.3);padding:10px 20px;border-radius:50px;font-size:0.9rem;font-weight:600;margin-bottom:32px;backdrop-filter:blur(10px)}
+        .badge-dot{width:8px;height:8px;background:var(--accent);border-radius:50%;animation:pulse 2s infinite}
+        @keyframes pulse{0%,100%{opacity:1}50%{opacity:0.5}}
+        h1{font-size:clamp(3rem,8vw,5.5rem);font-weight:900;line-height:1.05;margin-bottom:24px;background:var(--gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+        .hero p{font-size:1.4rem;color:var(--text-muted);max-width:600px;margin:0 auto 40px}
+        .cta-group{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+        .btn{padding:18px 36px;border-radius:12px;font-weight:700;font-size:1.1rem;text-decoration:none;transition:all 0.3s ease;display:inline-flex;align-items:center;gap:10px}
+        .btn-primary{background:var(--gradient);color:white;box-shadow:0 4px 30px rgba(20,184,166,0.4)}
+        .btn-primary:hover{transform:translateY(-3px);box-shadow:0 8px 40px rgba(20,184,166,0.5)}
+        .btn-secondary{background:rgba(255,255,255,0.05);color:white;border:1px solid rgba(255,255,255,0.1)}
+        .btn-secondary:hover{background:rgba(255,255,255,0.1)}
+        .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:32px;padding:80px 0;border-top:1px solid rgba(255,255,255,0.05);border-bottom:1px solid rgba(255,255,255,0.05)}
+        .stat{text-align:center}
+        .stat-value{font-size:3.5rem;font-weight:900;background:var(--gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+        .stat-label{color:var(--text-muted);margin-top:8px;font-size:1rem}
+        section{padding:100px 0}
+        .section-header{text-align:center;margin-bottom:64px}
+        .section-header h2{font-size:clamp(2rem,4vw,3rem);font-weight:800;margin-bottom:16px}
+        .section-header p{color:var(--text-muted);font-size:1.2rem;max-width:600px;margin:0 auto}
+        .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(350px,1fr));gap:24px}
+        .card{background:var(--card);border-radius:24px;padding:40px;border:1px solid rgba(255,255,255,0.05);transition:all 0.4s ease;position:relative;overflow:hidden}
+        .card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:var(--gradient);opacity:0;transition:opacity 0.3s}
+        .card:hover{transform:translateY(-8px);border-color:rgba(20,184,166,0.3)}
+        .card:hover::before{opacity:1}
+        .card-icon{width:64px;height:64px;background:rgba(20,184,166,0.15);border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:1.8rem;margin-bottom:24px}
+        .card h3{font-size:1.5rem;font-weight:700;margin-bottom:12px}
+        .card p{color:var(--text-muted);font-size:1rem;line-height:1.7}
+        .card-tag{display:inline-block;background:rgba(45,212,191,0.15);color:var(--accent);padding:6px 14px;border-radius:8px;font-size:0.85rem;font-weight:600;margin-top:20px}
+        .cta-section{background:var(--card);border-radius:32px;padding:80px 40px;text-align:center;position:relative;overflow:hidden;margin:60px 0}
+        .cta-section::before{content:'';position:absolute;inset:0;background:var(--gradient);opacity:0.1}
+        .cta-section h2{font-size:2.5rem;font-weight:800;margin-bottom:16px;position:relative}
+        .cta-section p{color:var(--text-muted);margin-bottom:32px;font-size:1.2rem;position:relative}
+        footer{padding:40px 0;text-align:center;color:var(--text-muted);border-top:1px solid rgba(255,255,255,0.05)}
+        footer a{color:var(--accent);text-decoration:none}
+        @media(max-width:768px){.hero-content{padding:60px 0}h1{font-size:2.5rem}.cards{grid-template-columns:1fr}.cta-section{padding:60px 24px}}
+    </style>
 </head>
 <body>
-<h1>📚 Study Tips: Learn Smarter, Not Harder</h1>
-
-<h2>🧠 How Memory Works</h2>
-<div class="tip">Your brain forgets 70% of new info within 24 hours. The key is <strong>spaced repetition</strong> - reviewing at increasing intervals.</div>
-
-<h2>🎯 Top Study Techniques</h2>
-<div class="tip"><strong>1. Active Recall</strong><br>Don't just re-read. Close the book and try to remember. Testing yourself is more effective than highlighting.</div>
-<div class="tip"><strong>2. Spaced Repetition</strong><br>Review after 1 day, 3 days, 1 week, 2 weeks. Use apps like Anki.</div>
-<div class="tip"><strong>3. Pomodoro Technique</strong><br>25 min focused study, 5 min break. Repeat 4x, then take 15-30 min break.</div>
-<div class="tip"><strong>4. Feynman Technique</strong><br>Explain the concept in simple words like teaching a child. If you can't, you don't understand it.</div>
-<div class="tip"><strong>5. Interleaving</strong><br>Mix different topics in one session instead of blocking. Harder but more effective.</div>
-<div class="tip"><strong>6. Mind Maps</strong><br>Visual connections between concepts. Great for big picture understanding.</div>
-<div class="tip"><strong>7. Practice Problems</strong><br>For math/science, doing problems beats reading examples 10x.</div>
-
-<h2>📅 Study Schedule Tips</h2>
-<div class="highlight">
-• Study hardest subjects when most alert (usually morning)<br>
-• Take breaks every 45-60 minutes max<br>
-• Review notes within 24 hours of class<br>
-• Don't cram - spread study over multiple days
-</div>
-
-<h2>🚫 What Doesn't Work</h2>
-<div class="tip" style="border-left:4px solid #e53935">
-❌ Re-reading textbooks<br>
-❌ Highlighting everything<br>
-❌ Multitasking while studying<br>
-❌ All-night cramming<br>
-❌ Studying with phone nearby
-</div>
-
-<h2>💡 Environment Hacks</h2>
-<div class="tip">
-• Find a consistent study spot<br>
-• Remove all distractions (phone in another room)<br>
-• Use website blockers during study time<br>
-• Background music: lo-fi or classical (no lyrics)
-</div>
-
-<div class="cta"><p>More learning tips: <a href="https://t.me/vvonha">t.me/vvonha</a></p></div>
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="badge"><span class="badge-dot"></span>Science-Backed Learning</div>
+                <h1>Study<br>Smarter</h1>
+                <p>Learn anything faster with evidence-based techniques. Retain more information while studying less. Used by top students worldwide.</p>
+                <div class="cta-group">
+                    <a href="#techniques" class="btn btn-primary">Master Learning →</a>
+                    <a href="https://t.me/vvonha" class="btn btn-secondary">📢 Join Community</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <div class="container">
+        <div class="stats">
+            <div class="stat"><div class="stat-value">3x</div><div class="stat-label">Better retention</div></div>
+            <div class="stat"><div class="stat-value">50%</div><div class="stat-label">Less study time needed</div></div>
+            <div class="stat"><div class="stat-value">90%</div><div class="stat-label">Recall after weeks</div></div>
+            <div class="stat"><div class="stat-value">A+</div><div class="stat-label">Average grade improvement</div></div>
+        </div>
+    </div>
+    <section id="techniques">
+        <div class="container">
+            <div class="section-header">
+                <h2>The Learning Playbook</h2>
+                <p>Proven techniques from cognitive science that actually work. No more wasted study sessions.</p>
+            </div>
+            <div class="cards">
+                <div class="card">
+                    <div class="card-icon">🔁</div>
+                    <h3>Spaced Repetition</h3>
+                    <p>Review information at increasing intervals. Day 1, Day 3, Day 7, Day 21. Tools like Anki automate this. Fights the forgetting curve scientifically.</p>
+                    <span class="card-tag">🧠 Memory</span>
+                </div>
+                <div class="card">
+                    <div class="card-icon">📝</div>
+                    <h3>Active Recall</h3>
+                    <p>Don't re-read — test yourself. Close the book and write what you remember. Flashcards, practice tests, self-quizzing. Retrieval strengthens memory traces.</p>
+                    <span class="card-tag">⚡ Technique</span>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🎯</div>
+                    <h3>Feynman Technique</h3>
+                    <p>Explain concepts in simple terms as if teaching a child. Find gaps in understanding. Simplify until clear. If you can't explain it simply, you don't understand it.</p>
+                    <span class="card-tag">💡 Understanding</span>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🔀</div>
+                    <h3>Interleaving</h3>
+                    <p>Mix different topics instead of blocking one subject. Math, then history, then science. Harder initially but builds stronger connections and flexibility.</p>
+                    <span class="card-tag">🔗 Connections</span>
+                </div>
+                <div class="card">
+                    <div class="card-icon">😤</div>
+                    <h3>Desirable Difficulty</h3>
+                    <p>Make learning slightly hard. Struggle creates strength. Easy studying feels productive but doesn't stick. Embrace the challenge — it means you're learning.</p>
+                    <span class="card-tag">💪 Mindset</span>
+                </div>
+                <div class="card">
+                    <div class="card-icon">⏰</div>
+                    <h3>Pomodoro Study</h3>
+                    <p>25 minutes focused study, 5-minute break. After 4 rounds, longer break. Maintains focus and prevents burnout. Time constraints create urgency.</p>
+                    <span class="card-tag">🎯 Focus</span>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🗺️</div>
+                    <h3>Mind Mapping</h3>
+                    <p>Visualize connections between concepts. Central idea → branches → sub-branches. Great for big-picture understanding and seeing relationships others miss.</p>
+                    <span class="card-tag">🖼️ Visual</span>
+                </div>
+                <div class="card">
+                    <div class="card-icon">😴</div>
+                    <h3>Sleep on It</h3>
+                    <p>Memory consolidation happens during sleep. Review before bed, not morning of test. Sleep deprivation destroys learning. 7-8 hours is non-negotiable.</p>
+                    <span class="card-tag">💤 Recovery</span>
+                </div>
+            </div>
+            <div class="cta-section">
+                <h2>Learn Faster Starting Today</h2>
+                <p>Join our community for study techniques, productivity tips, and learning resources.</p>
+                <a href="https://t.me/vvonha" class="btn btn-primary">📢 Join Free Channel</a>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <div class="container">
+            <p>© 2026 <a href="https://t.me/vvonha">@vvonha</a> • More guides at vvonha.github.io</p>
+        </div>
+    </footer>
 </body>
 </html>
